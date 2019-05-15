@@ -1,6 +1,5 @@
 
 Общая информация:
-[рщ](http://www.ict.gov.kg/uploads/ckfinder/files/DIGITAL%20KYRGYZSTAN-Current%20State%20and%20Way%20Forward_FINAL_Ru.pdf)
 
 09.05.2019
 Очередная встреча команды. 16 часовая продуктивная работа. Update в разработке: Мы решили перезалить проект на heroku. Новый интерфейс. У нас есть прогресс.
