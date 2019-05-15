@@ -6,7 +6,7 @@ Spring 5.0
 
 
 
-Gradle 5.2.1
+Maven
 
 
 
