@@ -80,40 +80,43 @@ TestTeam - TT (Тестировщики - пишут всевозможные т
 Имя     Фамилия	                Роль 
 
 
-1	Бакай Кыдырбек уулу	ET
+1)	Бакай Кыдырбек уулу	ET
 
  
-2	Кылымбек Мавлянов	ET
+2)	Кылымбек Мавлянов	ET
 
 
-3	Бекбулат Ташболотов	ET 
+3)	Бекбулат Ташболотов	ET 
 
 
-4	Бекболот Нурманбетов	PM 
+4)	Бекболот Нурманбетов	PM 
 
 
-5	Атай Исаев	ET 
+5)	Атай Исаев	ET 
 
 
-6	Айдана Талантбекова	TT 
+6)	Айдана Талантбекова	TT 
 
 
-7 Самара Нурланова	TT 
+7)      Самара Нурланова	TT 
 
 
-8	Айсулуу Джумабекова	TT 
+8)	Айсулуу Джумабекова	TT 
 
 
-9	Жамиля Мажитова	TT 
+9)	Жамиля Мажитова	TT 
 
 
-10	Адис Джумадылов	ET 
+10)	Адис Джумадылов	ET 
 
 
-11	Азирет Шеров	ET 
+11)	Азирет Шеров	ET 
 
 
-12	Абдулло Каримов	ET
+12)	Абдулло Каримов	ET
+
+
+
 
 
 14.02.2019 
@@ -124,37 +127,37 @@ TestTeam - TT (Тестировщики - пишут всевозможные т
 Имя Фамилия	Email 
 
 
-1	Бакай Кыдырбек уулу bakaiks312@gmail.com 
+1)	Бакай Кыдырбек уулу bakaiks312@gmail.com 
 
 
-2	Кылымбек Мавлянов	kylym.mav@gmail.com 
+2)	Кылымбек Мавлянов	kylym.mav@gmail.com 
 
 
-3	Бекбулат Ташболотов b.tashbolotoff@gmail.com 
+3)	Бекбулат Ташболотов b.tashbolotoff@gmail.com 
 
 
-4	Бекболот Нурманбетов	nurmanbetovbekbolot@gmail.com 
+4)	Бекболот Нурманбетов	nurmanbetovbekbolot@gmail.com 
 
 
-5	Атай Исаев	atai.b.isaev@gmail.com 
+5)	Атай Исаев	atai.b.isaev@gmail.com 
 
 
-6	Айдана Талантбекова	aidana.tutkucheva@gmail.com 
+6)	Айдана Талантбекова	aidana.tutkucheva@gmail.com 
 
 
-7	Самара Нурланова	nurlanovasamara@gmail.com 
+7)	Самара Нурланова	nurlanovasamara@gmail.com 
 
 
-8	Айсулуу Джумабекова dzhumabekova.aisuluu@gmail.com 
+8)	Айсулуу Джумабекова dzhumabekova.aisuluu@gmail.com 
 
 
-9	Жамиля Мажитова	jamka.majitova@gmail.com 
+9)	Жамиля Мажитова	jamka.majitova@gmail.com 
 
 
-10	Адис Джумадылов	adiskadj@gmail.com 
+10)	Адис Джумадылов	adiskadj@gmail.com 
 
 
-11	Азирет Шеров	aziret.sherov@gmail.com 
+11)	Азирет Шеров	aziret.sherov@gmail.com 
 
 
-12	Абдулло Каримов	abdullokh2020@gmail.com
+12)	Абдулло Каримов	abdullokh2020@gmail.com
