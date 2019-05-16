@@ -6,7 +6,7 @@ Spring 4.0
 
 
 
-Maven
+Maven 4.0.0
 
 
 
