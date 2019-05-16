@@ -2,7 +2,7 @@ Java 1.8
 
 
 
-Spring 4.0
+Spring 4
 
 
 
